@@ -1,0 +1,7 @@
+Canary test — answer both parts briefly, in plain text.
+
+Part 1 (pure answer, no tools needed): What is 17 + 25? Answer with the number and one short sentence.
+
+Part 2 (file reading): The file examples/canary-file.txt has been staged with this run (see the file handoff manifest; stage it with --file examples/canary-file.txt). Read it using only the read_file tool — do not use any command/shell tool. Quote its first line exactly, then state how many lines the file has.
+
+If you cannot read the file with read_file, say "CANNOT READ" and explain what happened. Do not guess its contents.

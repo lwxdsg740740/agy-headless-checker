@@ -1,0 +1,3 @@
+CANARY SENTINEL: the quick brown fox reads files, not shells.
+This is line two of the canary file.
+This is line three — quote line one exactly and count all three lines.
